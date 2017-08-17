@@ -18,4 +18,4 @@ A Nuc is a small colony centered on the queen, these small colonies will grow an
   * [Size jig 1](Jigs#size1) (19 <sup>1</sup>&frasl;<sub>8</sub> inch)/(48.57 cm) marked wood piece
 
 ### Materials
-* [Wood board](Materials#board) 1ft wide 1in deep at least 4ft long
+* [Wood board](Materials#board) 1ft wide 1in deep at least 4ft long <img src="https://github.com/AskingQuestions/Apiary/blob/master/Materials/Plank.png" align="center" width="128"/>
