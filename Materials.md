@@ -25,6 +25,6 @@ And more
 ## Tools
 Some of these tools you could replace with others.
 
-* Miter saw
+* Miter saw/Chop saw
 * Table saw with dado blade
 * Table router
